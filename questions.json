@@ -1,0 +1,1602 @@
+[
+{
+"id": 1,
+"case": "CASE 01",
+"question": "Bạn phát hiện sai lệch trong báo cáo doanh thu.",
+"options": [
+{
+"text": "Chọn phương án có vẻ dễ được nhìn nhận tốt nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Quy trách nhiệm ngay cho người lập báo cáo.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào kinh nghiệm của bản thân hơn dữ liệu.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra lại dữ liệu nguồn.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem xét các bước hình thành báo cáo từ lúc nhập số liệu đến lúc tổng hợp.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 2,
+"case": "CASE 02",
+"question": "Một khách hàng phàn nàn sản phẩm bị lỗi.",
+"options": [
+{
+"text": "Trả lời theo điều khách hàng muốn nghe.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng ngay để bảo vệ công ty.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào nhận định ban đầu của mình.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Thu thập dữ liệu trước khi kết luận.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại chuỗi nguyên nhân có thể xảy ra từ sản xuất đến giao hàng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 3,
+"case": "CASE 03",
+"question": "CEO đưa ra ý kiến trái ngược với dữ liệu bạn có.",
+"options": [
+{
+"text": "Đồng ý để tạo ấn tượng tốt.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Tin CEO vì CEO là lãnh đạo.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin kinh nghiệm cá nhân hơn dữ liệu.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Đối chiếu dữ liệu trước khi quyết định.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng của quyết định đó đến các bộ phận và kết quả liên quan.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 4,
+"case": "CASE 04",
+"question": "Bạn đọc được một tin tức gây sốc trên mạng.",
+"options": [
+{
+"text": "Chia sẻ vì nhiều người đang chia sẻ.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vì phù hợp với quan điểm của mình.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra nguồn tin.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem mục đích lan truyền và tác động có thể tạo ra từ thông tin đó.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 5,
+"case": "CASE 05",
+"question": "Một nhân viên liên tục đi trễ.",
+"options": [
+{
+"text": "Chọn cách xử lý mà công ty thường mong muốn.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khiển trách ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng nhân viên thiếu trách nhiệm.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm hiểu nguyên nhân thực tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Kiểm tra các yếu tố trong ca làm, chấm công hoặc phân công có thể gây ra tình trạng này.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 6,
+"case": "CASE 06",
+"question": "Nhà cung cấp tăng giá đột ngột.",
+"options": [
+{
+"text": "Chọn phương án an toàn nhất cho bản thân.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng mạnh vì cảm thấy bị ép giá.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng họ đang lợi dụng tình hình.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "So lại dữ liệu thị trường và mức giá liên quan.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem việc tăng giá ảnh hưởng thế nào đến tồn kho, chi phí, giao hàng và kế hoạch cung ứng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 7,
+"case": "CASE 07",
+"question": "Một đồng nghiệp phê bình công việc của bạn.",
+"options": [
+{
+"text": "Trả lời theo cách tạo hình ảnh tốt.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng tự vệ ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Cho rằng người đó có ác ý.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra tính chính xác của góp ý.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Tìm nguyên nhân sâu hơn khiến vấn đề đó xuất hiện trong công việc.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 8,
+"case": "CASE 08",
+"question": "Doanh số tháng này giảm.",
+"options": [
+{
+"text": "Chọn câu trả lời có vẻ chuyên nghiệp.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Lo lắng và yêu cầu xử lý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng thị trường đang xấu.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem lại số liệu doanh thu.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại mô hình bán hàng, nguồn khách, kênh bán, giá và khả năng vận hành.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 9,
+"case": "CASE 09",
+"question": "Một khách hàng lớn đe dọa hủy hợp đồng.",
+"options": [
+{
+"text": "Nói điều họ muốn nghe.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng theo áp lực.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng khách hàng đang gây sức ép.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Thu thập dữ liệu trước.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem việc khách hàng này rời đi sẽ ảnh hưởng thế nào đến nhóm khách hàng, doanh thu và vận hành.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 10,
+"case": "CASE 10",
+"question": "Xuất hiện lỗi trong dây chuyền sản xuất.",
+"options": [
+{
+"text": "Chọn phương án được cho là đúng nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Dừng ngay hoạt động.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào kinh nghiệm xử lý cũ.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu lỗi.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại các khâu từ nguyên liệu, máy móc, thao tác, kiểm tra chất lượng đến thành phẩm.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 11,
+"case": "CASE 11",
+"question": "Bạn nhận được email tố cáo nội bộ ẩn danh.",
+"options": [
+{
+"text": "Chọn cách xử lý mà lãnh đạo muốn thấy.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Tin ngay và phản ứng tức thì.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vì nội dung phù hợp suy nghĩ của mình.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xác minh thông tin trước.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem có lỗ hổng nào trong cách quản lý, phản ánh hoặc kiểm soát nội bộ tạo ra vụ việc này không.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 12,
+"case": "CASE 12",
+"question": "Một nhân viên xuất sắc xin nghỉ việc.",
+"options": [
+{
+"text": "Nói điều giúp giữ hình ảnh quản lý.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Tức giận vì bị động.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng nhân viên thiếu trung thành.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm hiểu nguyên nhân thực tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem các yếu tố về lương, vai trò, môi trường, quản lý hoặc lộ trình có dẫn đến việc nghỉ không.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 13,
+"case": "CASE 13",
+"question": "Báo chí đưa tin tiêu cực về công ty.",
+"options": [
+{
+"text": "Chọn phản hồi đẹp nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin theo nhận định ban đầu.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra nguồn và dữ liệu.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng đến khách hàng, đối tác, nhân viên, pháp lý và thương hiệu.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 14,
+"case": "CASE 14",
+"question": "Một đối tác hứa lợi nhuận rất cao.",
+"options": [
+{
+"text": "Chọn câu trả lời khôn ngoan nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Hào hứng tham gia ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vì từng gặp trường hợp tương tự.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu đầu tư.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem mô hình tạo lợi nhuận từ đâu, duy trì bằng gì và rủi ro nằm ở đâu.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 15,
+"case": "CASE 15",
+"question": "Khách hàng VIP yêu cầu ngoại lệ quy trình.",
+"options": [
+{
+"text": "Làm điều giúp được đánh giá cao.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng khách hàng luôn đúng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra ảnh hưởng trước khi quyết định.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ngoại lệ này ảnh hưởng đến quy định, công bằng khách hàng, trách nhiệm và vận hành ra sao.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 16,
+"case": "CASE 16",
+"question": "CEO yêu cầu hoàn thành dự án sớm hơn 50%.",
+"options": [
+{
+"text": "Chọn đáp án được kỳ vọng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng sẽ có cách giải quyết.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem lại nguồn lực hiện có.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem phần nào có thể rút ngắn, phần nào không nên rút và rủi ro nếu đổi tiến độ.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 17,
+"case": "CASE 17",
+"question": "Nhân viên báo cáo số liệu bất thường.",
+"options": [
+{
+"text": "Chọn cách phản hồi chuẩn mực.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Cho rằng có sai sót ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào kinh nghiệm cá nhân.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu gốc.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem cách thu thập, nhập, duyệt và tổng hợp số liệu có tạo ra sai lệch không.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 18,
+"case": "CASE 18",
+"question": "Một đồng nghiệp được thăng chức thay vì bạn.",
+"options": [
+{
+"text": "Phản ứng theo điều xã hội mong đợi.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khó chịu ngay lập tức.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng quyết định không công bằng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm hiểu tiêu chí bổ nhiệm.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem cách công ty đặt tiêu chí, đo năng lực và truyền thông cơ hội thăng tiến.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 19,
+"case": "CASE 19",
+"question": "Xuất hiện tin đồn sáp nhập công ty.",
+"options": [
+{
+"text": "Chọn câu trả lời khôn ngoan.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Lo lắng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin theo thông tin đang lan truyền.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Chờ dữ liệu chính thức.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Chuẩn bị các kịch bản có thể ảnh hưởng đến nhân sự, khách hàng, hợp đồng và vận hành.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 20,
+"case": "CASE 20",
+"question": "Khách hàng hủy đơn hàng lớn.",
+"options": [
+{
+"text": "Chọn phản ứng được đánh giá cao.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng cảm xúc.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng khách hàng thay đổi thất thường.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm nguyên nhân cụ thể.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại hành trình từ tư vấn, báo giá, đặt hàng, giao hàng đến chăm sóc sau bán.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 21,
+"case": "CASE 21",
+"question": "Bạn được giao nhiệm vụ ngoài chuyên môn.",
+"options": [
+{
+"text": "Chọn đáp án an toàn.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Từ chối ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng mình không phù hợp.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm hiểu yêu cầu nhiệm vụ.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem nhiệm vụ này liên quan đến mục tiêu chung nào và mình cần phối hợp với ai để làm đúng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 22,
+"case": "CASE 22",
+"question": "Một nhân viên mắc lỗi lần đầu.",
+"options": [
+{
+"text": "Chọn cách xử lý được đánh giá tốt.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khiển trách ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng người đó bất cẩn.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm nguyên nhân.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lỗi này có thể phòng bằng hướng dẫn, checklist, phân quyền hoặc kiểm tra chéo không.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 23,
+"case": "CASE 23",
+"question": "Đối thủ giảm giá mạnh.",
+"options": [
+{
+"text": "Chọn câu trả lời chuyên nghiệp.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Giảm giá ngay lập tức.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng phải đáp trả tương tự.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem lại dữ liệu thị trường.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại vị thế cạnh tranh, nhóm khách cần giữ và giá trị mình đang cung cấp.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 24,
+"case": "CASE 24",
+"question": "Khách hàng yêu cầu tính năng mới.",
+"options": [
+{
+"text": "Trả lời theo hướng làm hài lòng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng nhu cầu này rất quan trọng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xác minh nhu cầu thực tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem tính năng này ảnh hưởng đến sản phẩm hiện tại, đội kỹ thuật, bảo trì và khách hàng khác.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 25,
+"case": "CASE 25",
+"question": "Một quản lý cấp cao chỉ đạo trái quy trình.",
+"options": [
+{
+"text": "Làm theo để giữ hình ảnh.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Chấp nhận ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng cấp trên luôn đúng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Đối chiếu với quy định.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem cách đạt mục tiêu nhưng vẫn có ghi nhận, kiểm soát và trách nhiệm rõ ràng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 26,
+"case": "CASE 26",
+"question": "Xuất hiện lỗi bảo mật dữ liệu.",
+"options": [
+{
+"text": "Chọn phản ứng đẹp nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khóa hệ thống ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng lỗi do nhân viên.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Điều tra nguyên nhân.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem phạm vi ảnh hưởng, bằng chứng cần giữ, bên cần thông báo và cách ngăn lỗi tái diễn.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 27,
+"case": "CASE 27",
+"question": "Một nhân viên giỏi nhưng khó hợp tác.",
+"options": [
+{
+"text": "Chọn phương án được mong đợi.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Loại bỏ ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng kỹ năng quan trọng hơn hợp tác.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu hiệu suất.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem tác động của người này đến kết quả, tinh thần đội nhóm và cách phối hợp chung.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 28,
+"case": "CASE 28",
+"question": "Bạn phát hiện số liệu KPI bất thường.",
+"options": [
+{
+"text": "Chọn câu trả lời hợp lý nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Quy lỗi ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào trực giác.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem cách đặt chỉ tiêu, cách ghi nhận, người chịu trách nhiệm và động cơ làm sai lệch KPI.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 29,
+"case": "CASE 29",
+"question": "Khách hàng khiếu nại công khai trên mạng.",
+"options": [
+{
+"text": "Trả lời để giữ hình ảnh.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Tranh luận ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng khách hàng đang cố tình.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Thu thập dữ liệu vụ việc.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem cách xử lý khách hàng, phản hồi công khai, trách nhiệm nội bộ và phòng ngừa vụ tương tự.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 30,
+"case": "CASE 30",
+"question": "Doanh nghiệp chuẩn bị mở chi nhánh mới.",
+"options": [
+{
+"text": "Chọn câu trả lời lãnh đạo muốn nghe.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Hào hứng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng mở rộng luôn tốt.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem lại dữ liệu thị trường.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem năng lực hỗ trợ của bán hàng, vận hành, kho, tài chính và quản trị khi mở chi nhánh.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 31,
+"case": "CASE 31",
+"question": "Bạn nhận được lời đề nghị hoa hồng riêng.",
+"options": [
+{
+"text": "Chọn câu trả lời đạo đức nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng ai cũng làm vậy.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra tính hợp lệ.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng của khoản hoa hồng đến quyết định mua bán, trách nhiệm cá nhân và tính minh bạch.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 32,
+"case": "CASE 32",
+"question": "Nhân viên đề xuất thay đổi quy trình.",
+"options": [
+{
+"text": "Chọn phương án tiến bộ nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Từ chối ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng quy trình cũ luôn tốt hơn.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem xét đề xuất.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Thử ở phạm vi nhỏ, theo dõi tác động và chỉ mở rộng nếu không làm hỏng các khâu liên quan.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 33,
+"case": "CASE 33",
+"question": "Một khách hàng lớn yêu cầu đặc quyền.",
+"options": [
+{
+"text": "Chọn cách ứng xử đẹp.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng khách hàng lớn luôn đúng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu kinh doanh.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem việc cấp đặc quyền có công bằng với khách hàng khác và chính sách chung không.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 34,
+"case": "CASE 34",
+"question": "Có tin đồn về khủng hoảng kinh tế.",
+"options": [
+{
+"text": "Chọn phản ứng khôn ngoan.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Hoảng sợ ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin theo đám đông.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu kinh tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Chuẩn bị nhiều kịch bản cho dòng tiền, khách hàng, tồn kho, nhân sự và hợp đồng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 35,
+"case": "CASE 35",
+"question": "Một sản phẩm mới thất bại.",
+"options": [
+{
+"text": "Chọn câu trả lời tích cực nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đổ lỗi ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng thị trường không phù hợp.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Tìm nguyên nhân.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại chuỗi phát triển sản phẩm từ nhu cầu, thiết kế, định giá, truyền thông đến bán hàng.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 36,
+"case": "CASE 36",
+"question": "Đối thủ tung công nghệ mới.",
+"options": [
+{
+"text": "Chọn phương án gây ấn tượng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng tức thì.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng phải bắt chước.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu thị trường.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem công nghệ đó làm thay đổi khách hàng, đối thủ, năng lực nội bộ và hướng đi của ngành ra sao.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 37,
+"case": "CASE 37",
+"question": "Bạn nhận được đánh giá hiệu suất thấp.",
+"options": [
+{
+"text": "Chọn phản ứng đúng chuẩn.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khó chịu ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng đánh giá không công bằng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu đánh giá.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem lại cách giao mục tiêu, cách đo kết quả, phản hồi giữa kỳ và hỗ trợ từ quản lý.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 38,
+"case": "CASE 38",
+"question": "Khách hàng muốn thay đổi hợp đồng phút cuối.",
+"options": [
+{
+"text": "Chọn phương án mềm mỏng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý hoặc từ chối ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin theo cảm nhận ban đầu.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra điều khoản.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng đến pháp lý, chi phí, tiến độ, trách nhiệm và cách ghi nhận thay đổi.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 39,
+"case": "CASE 39",
+"question": "Xuất hiện công nghệ AI mới.",
+"options": [
+{
+"text": "Chọn quan điểm thời thượng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Lo lắng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng AI sẽ thay thế tất cả.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu thực tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem công việc nào bị ảnh hưởng, năng lực nào cần học và quy trình nào nên thử nghiệm trước.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 40,
+"case": "CASE 40",
+"question": "Một nhân viên liên tục đạt KPI cao.",
+"options": [
+{
+"text": "Chọn cách nhìn tích cực nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Khen thưởng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng nhân viên rất giỏi.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra dữ liệu hiệu suất.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem kết quả cao đến từ năng lực, phân bổ khách hàng, cơ chế thưởng hay cách đặt chỉ tiêu.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 41,
+"case": "CASE 41",
+"question": "Bạn được giao ngân sách lớn.",
+"options": [
+{
+"text": "Chọn phương án được kỳ vọng.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Chi tiêu ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào kinh nghiệm cá nhân.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu tài chính.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Thiết lập cách chi, phê duyệt, theo dõi hiệu quả và điểm dừng nếu lệch mục tiêu.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 42,
+"case": "CASE 42",
+"question": "Một quy định mới được ban hành.",
+"options": [
+{
+"text": "Chọn phản ứng chuẩn mực.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Chấp nhận ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng quy định luôn đúng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Đọc và xem nội dung cụ thể.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem quy định mới làm thay đổi hồ sơ, vận hành, nhân sự, khách hàng và kiểm soát nội bộ ra sao.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 43,
+"case": "CASE 43",
+"question": "Khách hàng đề nghị bỏ qua thủ tục.",
+"options": [
+{
+"text": "Chọn phương án ngoại giao.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng linh hoạt là tốt.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem rủi ro.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem thủ tục đó đang kiểm soát điều gì và cách rút gọn nhưng vẫn giữ điểm kiểm soát tối thiểu.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 44,
+"case": "CASE 44",
+"question": "Một dự án đang vượt ngân sách.",
+"options": [
+{
+"text": "Chọn câu trả lời đẹp nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Cắt giảm ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng mọi thứ sẽ tự ổn.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem số liệu.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem phần vượt đến từ phạm vi thay đổi, báo giá, tiến độ, phê duyệt hay kiểm soát chi.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 45,
+"case": "CASE 45",
+"question": "Bạn phát hiện xung đột lợi ích.",
+"options": [
+{
+"text": "Chọn cách xử lý đúng hình ảnh.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Phản ứng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng không nghiêm trọng.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Kiểm tra bằng chứng.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng đến tính minh bạch, quyền quyết định và trách nhiệm của các bên liên quan.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 46,
+"case": "CASE 46",
+"question": "Đội nhóm xảy ra mâu thuẫn.",
+"options": [
+{
+"text": "Chọn phản ứng xã hội mong đợi.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Can thiệp ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin theo người mình quen biết.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Thu thập dữ liệu từ nhiều phía.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem mâu thuẫn đến từ cá nhân, mục tiêu công việc, phân quyền hay cách giao tiếp.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 47,
+"case": "CASE 47",
+"question": "Công ty mất khách hàng lớn.",
+"options": [
+{
+"text": "Chọn câu trả lời tích cực.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Lo lắng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng thị trường thay đổi.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu khách hàng.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem toàn bộ hành trình khách hàng từ nhu cầu, tư vấn, sử dụng, phản hồi đến quyết định rời đi.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 48,
+"case": "CASE 48",
+"question": "Một công nghệ cũ sắp bị thay thế.",
+"options": [
+{
+"text": "Chọn quan điểm hiện đại nhất.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Chống đối ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng công nghệ cũ vẫn đủ tốt.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu thực tế.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem việc chuyển đổi ảnh hưởng đến dữ liệu, con người, khách hàng, chi phí và vận hành.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 49,
+"case": "CASE 49",
+"question": "Nhân viên đề nghị làm việc từ xa.",
+"options": [
+{
+"text": "Chọn đáp án được yêu thích.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Đồng ý hoặc từ chối ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin vào kinh nghiệm cá nhân.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu hiệu suất.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem ảnh hưởng đến phối hợp đội nhóm, đo lường kết quả, khách hàng và trách nhiệm công việc.",
+"level": "L4",
+"score": 4
+}
+]
+},
+{
+"id": 50,
+"case": "CASE 50",
+"question": "Doanh nghiệp đứng trước cơ hội mở rộng quốc tế.",
+"options": [
+{
+"text": "Chọn câu trả lời thể hiện tầm nhìn.",
+"level": "L0",
+"score": 0
+},
+{
+"text": "Hào hứng ngay.",
+"level": "L1",
+"score": 1
+},
+{
+"text": "Tin rằng cơ hội không thể bỏ lỡ.",
+"level": "L2",
+"score": 2
+},
+{
+"text": "Xem dữ liệu thị trường.",
+"level": "L3",
+"score": 3
+},
+{
+"text": "Xem điều kiện thị trường, pháp lý, đối tác, năng lực cung ứng và lộ trình thử trước khi mở rộng.",
+"level": "L4",
+"score": 4
+}
+]
+}
+]
